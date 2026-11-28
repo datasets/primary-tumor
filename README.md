@@ -4,6 +4,8 @@ This is a dataset about primary tumors in people.
 Locations of primary tumors are locations in body where the tumor first appeared 
 and from there started to metastasize to other parts of the body.
 
+This is a frozen snapshot and is no longer updated: the source is a fixed benchmark dataset that does not change.
+
 ## Data
 
 This dataset was found on [OpenML - primary-tumor](https://www.openml.org/d/171)
